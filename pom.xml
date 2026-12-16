@@ -94,7 +94,7 @@ Inc., 51 Franklin Street, Fifth Floor, Boston, MA  02110-1301, USA.
     <!-- **************************************** -->
     <exo.releases.repo.url>https://repository.exoplatform.org/service/local/staging/deploy/maven2/</exo.releases.repo.url>
     <exo.snapshots.repo.url>https://repository.exoplatform.org/content/repositories/meeds-snapshots</exo.snapshots.repo.url>
-    <exo.public.repo.url>http://repository.exoplatform.org/public/</exo.public.repo.url>
+    <exo.public.repo.url>https://repository.exoplatform.org/public/</exo.public.repo.url>
     <!-- **************************************** -->
     <!-- Site URL                                 -->
     <!-- **************************************** -->
